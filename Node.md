@@ -27,9 +27,10 @@ body:
 
 ### Example
 POST http://endless.adamant.im/api/accounts/delegates/?address=
+
 body
 {
-secret = shift credit run sea order flower tribe invest march govern blanket absorb
+secret = shift credit run sea order flower tribe invest march govern blanket absorzb
 }
 
 ### Answer example
@@ -441,14 +442,108 @@ http://endless.adamant.im/api/peers/version
 
 # Signatures
 
-## Get Peer Version/Build Time	
+## Get Signature Fees	
 ### Endpoint Format
-GET /api/peers/version
+GET /api/signatures/fee
 
 ### Description
 
 ### Example
-http://endless.adamant.im/api/peers/version
+http://endless.adamant.im/api/signatures/fee
 
 ### Answer example
-`{"success":true,"nodeTimestamp":57806410,"build":"","commit":"b07aaf9580dffb5cc95cc65f303f6f1e5fca7d9c","version":"0.5.2"}`
+`{"success":true,"nodeTimestamp":57806565,"fee":500000000}`
+
+## Add Second Passphrase !!!!!!!!!!!!!!!!!!!!!!!!	
+### Endpoint Format
+PUT /api/signatures
+
+### Description
+
+### Example
+
+### Answer example
+``
+# Transactions
+
+## Get List of Transactions	
+### Endpoint Format
+GET /api/transactions
+
+### Description
+
+### Example
+http://endless.adamant.im/api/transactions
+
+### Answer example
+`{"success":true,"nodeTimestamp":57806800,"transactions":[{"id":"12154642911137703318","height":3245671,"blockId":"13885000778367150465","type":8,"timestamp":23284514,"senderPublicKey":"cdab95b082b9774bd975677c868261618c7ce7bea97d02e0f56d483e30c077b6","senderId":"U15423595369615486571","recipientId":"U12777528161244463452","recipientPublicKey":"738a15db24bd055d65a449dee27508708a2c6b8457c3033fb5f389ac0e3b4c9e","amount":0,"fee":100000,"signature":"8c846fbd41b84635283096bb5833745886760776a433bb050505aaf045efb0f97ce69cd9f108dc4e58392bb507848e1e75d6ea203e7c7904881c44d0f61e2901","signatures":[],"confirmations":6852003,"asset":{}},{"id":"5362251992539658442","height":3245671,"blockId":"13885000778367150465","type":8,"timestamp":23284514,"senderPublicKey":"1e214309cc659646ecf1d90fa37be23fe76854a76e3b4da9e4d6b65a718baf8b","senderId":"U7047165086065693428","recipientId":"U471508471603300989","recipientPublicKey":"30ec2627dda47d0681027c5a2f2e1f409fe7dd10fe2f5f29be32c9630ad5c081","amount":0,"fee":100000,"signature":"4cd8c58df1a0ec8b7fd88c7278407a501aa44a8a7e51e8409c1b6be66ff05c2e58483d5419be58d05223556df944ea0a35e674d8bbed805d91dbb5b0a3fa7e04","signatures":[],"confirmations":6852003,"asset":{}},`
+
+## Get List of Transactions	
+### Endpoint Format
+PUT /api/transactions
+
+Parameters:
+recipientId= 
+amount = 
+secret = 
+
+### Description
+
+### Example
+PUT /api/transactions
+
+Parameters:
+recipientId= U12777528161244463452
+amount = 1
+secret = shift credit run sea order flower tribe invest march govern blanket absorzb
+
+### Answer example !!!!!!!!!!!!!!!!!!
+``
+
+## Get Transaction		
+### Endpoint Format
+GET api/transactions/get?id={id}
+
+### Description
+
+### Example
+http://endless.adamant.im/api/transactions/get?id=12154642911137703318
+
+### Answer example !!!!!!!!!!!!!!!!!!
+`{"success":true,"nodeTimestamp":57807480,"transaction":{"id":"12154642911137703318","height":3245671,"blockId":"13885000778367150465","type":8,"timestamp":23284514,"senderPublicKey":"cdab95b082b9774bd975677c868261618c7ce7bea97d02e0f56d483e30c077b6","senderId":"U15423595369615486571","recipientId":"U12777528161244463452","recipientPublicKey":"738a15db24bd055d65a449dee27508708a2c6b8457c3033fb5f389ac0e3b4c9e","amount":0,"fee":100000,"signature":"8c846fbd41b84635283096bb5833745886760776a433bb050505aaf045efb0f97ce69cd9f108dc4e58392bb507848e1e75d6ea203e7c7904881c44d0f61e2901","signatures":[],"confirmations":6852138,"asset":{}}}`
+
+## Get Specific Unprocessed Transaction		
+### Endpoint Format
+GET /api/transactions/queued/get?id={id}
+
+### Description
+
+### Example
+http://endless.adamant.im/api/transactions/queued/get?id=12154642911137703318
+
+### Answer example !!!!!!!!!!!!!!!!!!
+`{"success":false,"nodeTimestamp":57807578,"error":"Transaction not found"}`
+
+## Get Unprocessed Transactions !!!!!!!!!!!!!!!!!!1		
+### Endpoint Format
+GET /api/transactions/unconfirmed
+
+### Description
+
+### Example
+http://endless.adamant.im/api/transactions/unconfirmed
+
+### Answer example !!!!!!!!!!!!!!!!!!
+`{"success":false,"nodeTimestamp":57807578,"error":"Transaction not found"}`
+
+## Get Unprocessed Transactions !!!!!!!!!!!!!!!!!!1		
+### Endpoint Format
+GET /api/transactions/unconfirmed
+
+### Description
+
+### Example
+http://endless.adamant.im/api/transactions/unconfirmed
+
+### Answer example !!!!!!!!!!!!!!!!!!
+`{"success":false,"nodeTimestamp":57807578,"error":"Transaction not found"}`
