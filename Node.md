@@ -548,3 +548,17 @@ http://endless.adamant.im/api/transactions/unconfirmed
 
 ### Answer example !!!!!!!!!!!!!!!!!!
 `{"success":false,"nodeTimestamp":57807578,"error":"Transaction not found"}`
+
+# States
+
+## !!!!	
+### Endpoint Format
+GET /api/states/get?id=
+
+### Description
+
+### Example
+http://endless.adamant.im/api/states/get?id=
+
+### Answer example
+``
