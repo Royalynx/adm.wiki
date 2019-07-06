@@ -35,8 +35,9 @@ secret = shift credit run sea order flower tribe invest march govern blanket abs
 }
 
 ### Answer example
-`"success":true,"nodeTimestamp":57206533,"account":{"address":"U17503614588421099901","unconfirmedBalance":"9900000","balance":"9900000","publicKey":"d4934ceb46d7325c29df3723d3d7191387d417f43ecd3d235e7cda002161e98b","unconfirmedSignature":0,"secondSignature":0,"secondPublicKey":null,"multisignatures":null,"u_multisignatures":null}`
-
+```
+"success":true,"nodeTimestamp":57206533,"account":{"address":"U17503614588421099901","unconfirmedBalance":"9900000","balance":"9900000","publicKey":"d4934ceb46d7325c29df3723d3d7191387d417f43ecd3d235e7cda002161e98b","unconfirmedSignature":0,"secondSignature":0,"secondPublicKey":null,"multisignatures":null,"u_multisignatures":null}`
+```
 ## Get Account Balance
 ### Endpoint Format
 GET /api/accounts/getBalance?address={address}
